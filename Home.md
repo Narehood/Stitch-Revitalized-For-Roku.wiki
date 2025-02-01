@@ -19,7 +19,7 @@ This channel is based on the now archived Stich channel https://github.com/0xW1s
 3. **Usage**: Learn how to navigate the interface and utilize all the features.
 
 ### Documentation
-- [Installation Guide](#) (coming soon)
+- [Installation Guide](https://github.com/Narehood/Stitch-Revitalized-For-Roku/wiki/Installation)
 - [Configuration Guide](#) (coming soon)
 - [User Guide](#) (coming soon)
 - [FAQ](#) (coming soon)
